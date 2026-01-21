@@ -1,0 +1,96 @@
+
+ .navbar{
+            background-color: blanchedalmond;
+            padding: 15px 30px;
+            border-radius: 20px;
+            width: 100%;
+ }
+           .nav-menu{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            border-radius: 10px;
+            align-items: center;
+            margin-bottom: 90px;
+        }
+        .nav-link{
+            text-decoration: none;
+            font-size: 25px;
+            font-family: calabri;
+            padding: 10px 15px;
+            border-radius: 10px;
+        }
+        .nav-link:hover {
+            background-color: lightskyblue;
+        }
+main{
+            background-color: coral;
+            padding: 20px;
+            margin:  20px auto;
+            max-width: 1000px;
+            border-radius: 30px;
+        }
+        h1{
+          font-weight: bold;
+            color: burlywood;
+            font-family: "JetBrains Mono";
+            text-decoration: underline;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+        }
+        .hero-image{
+            background-image: url("assets/images/hawaii-illustration-retro-comic-style.jpg");
+            background-size:cover;
+            background-position: center;
+            height: 540px;
+            border-radius: 08px;
+        }
+        .hero-text{
+            text-decoration: none;
+            font-family: Times;
+            color: red;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            position: relative;
+            top: 50%;
+        }
+        .content{
+            background-color: coral;
+            border-radius: 10px;
+            background-color: white;
+            text-decoration: none;
+            font-family: calabri;
+            margin-bottom: 20px;
+            background-color: burlywood;
+        }
+        p{
+             margin-bottom: 20px;
+            background-color: aqua;
+            border-radius: 10px;
+        }
+        h1{
+            color: black;
+            text-align: center;
+            text-decoration: none;
+            font-family: math;
+            border-radius: 10px;
+
+        }
+        iframe{
+            width: 100%;
+        }
+        .Youtube{
+            display: flex;
+            justify-content: center;
+            border-radius: 20px;
+            margin-right: 10px;
+            gap: 10px;
+        }
+        .about-us2{
+            font-family: "DejaVu Sans";
+            font-size:  ;
+        }
